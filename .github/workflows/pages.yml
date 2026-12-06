@@ -29,6 +29,8 @@ jobs:
           test -f site/index.html
       - name: Add lesson 6 directory
         run: install -D -m 644 index.html site/business-card-directory/index.html
+      - name: Add lesson 8 PC anatomy
+        run: install -D -m 644 lesson-08/index.html site/lesson-08/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
