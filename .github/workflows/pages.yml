@@ -27,6 +27,8 @@ jobs:
         run: |
           unzip -q architecture-workshop-1206-site.zip -d site
           test -f site/index.html
+      - name: Add lesson 6 directory
+        run: install -D -m 644 index.html site/business-card-directory/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
